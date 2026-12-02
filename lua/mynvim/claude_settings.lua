@@ -116,6 +116,7 @@ local enforced_prompt = [[
 - Run the tests after every change.
 - Never add "Co-Authored-By" or "Generated with Claude Code" lines to commits or PRs.
 - Never query any Database, always ask for information on the tables.
+- Never read .env files
 ]]
 
 -- Rules that must always be present (added, never removed)
